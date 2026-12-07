@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-treasuries)](https://m8ven.ai/mcp/apumiaaifund/apumia-treasuries?s=readme)
+
 # APUMIA US Treasuries Fixed-Income Engine
 
 **Deterministic Zero-Float DV01, Modified Duration, and yield curve pricing engine for US Treasury securities.**
